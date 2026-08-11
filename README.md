@@ -4,7 +4,7 @@
 
 I build web and mobile applications end to end, from backend architecture to user-facing interfaces. My recent work centers on enterprise systems: ERP for manufacturing, employee self service platforms, and HRIS, alongside custom Odoo implementations and cross-platform mobile apps.
 
-I work across the stack: PHP frameworks for enterprise backends, React and Vue for modern frontends, Flutter for mobile, and Python for automation and data tasks.
+I work across the stack: PHP frameworks for enterprise backends, React and Vue with Tailwind CSS for modern frontends, Flutter for mobile, and Python for automation and data tasks. I also handle UI/UX design, so the interfaces I build are both functional and easy to use.
 
 ---
 
@@ -26,6 +26,7 @@ I work across the stack: PHP frameworks for enterprise backends, React and Vue f
 
 ![React.js](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Mobile**
 
@@ -40,6 +41,11 @@ I work across the stack: PHP frameworks for enterprise backends, React and Vue f
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Design**
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![UI/UX Design](https://img.shields.io/badge/UI%2FUX%20Design-FF61F6?style=flat-square&logo=figma&logoColor=white)
 
 **Business Systems**
 
